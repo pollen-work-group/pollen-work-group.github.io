@@ -1,0 +1,20 @@
+
+---
+title: "Pollen Working Group Meetup at AGU26"
+author: "Xueying Zhang"
+date: 2026-12-08
+description: "Connecting pollen researchers at the AGU26 meeting."
+image: agu26_meet_up_photo.jpg
+categories:
+  - In-person meetup
+---
+
+![](agu26_meet_up_photo.jpg){width=100%}
+
+A big thank you to everyone who joined our Pollen Working Group meetup during AGU26!
+
+More than 20 AGU attendees joined our in-person meetup on Tuesday. We hosted an "elevator pitch" session, giving participants an opportunity to introduce their pollen-related research and exchange ideas across disciplines.
+
+It was wonderful to hear about so many exciting studies and to welcome new researchers to our growing community. 
+
+

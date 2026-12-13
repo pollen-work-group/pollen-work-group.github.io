@@ -1,0 +1,70 @@
+
+---
+title: "Join Our Network"
+page-layout: full
+---
+
+We welcome researchers, students, government scientists,
+healthcare professionals, and industry partners interested
+in pollen research.
+
+## Why Join?
+
+- Receive the invite of monthly meeting series.
+- Keep tuned for the recent meetings and webinars information.
+- Connect with other pollen researchers.
+
+
+
+## Membership Registration
+
+We welcome new members from around the world who are
+interested in advancing pollen science and fostering
+interdisciplinary collaborations.
+
+Please complete our online membership registration form
+by clicking the button below.
+
+[Join the Pollen Working Group](https://docs.google.com/forms/d/e/1FAIpQLSfpwkzlHMsUs9aTHGCuUC80DUhqRlJFjDPER3cpG-mXnKcHuQ/viewform?usp=header){.btn .btn-success .btn-lg target="_blank"}
+
+If you are unable to access Google Forms, please send an
+email to [Xueying Zhang](mailto:xueying.zhang@bcm.edu)
+with the following information:
+
+- Full name
+- Email address
+- Institution or organization
+- Research interests
+
+We look forward to welcoming you to our growing pollen
+research community!
+
+
+
+## Manage Your Membership
+
+::: {.membership-grid}
+
+::: {.membership-card}
+
+::: {.membership-card}
+
+### Unsubscribe
+
+If you no longer wish to receive announcements from
+the Pollen Working Group, please contact us to remove
+your email address from our mailing list.
+
+[Unsubscribe](mailto:YOUR_EMAIL?subject=Pollen%20Working%20Group%20Unsubscribe%20Request){.btn .btn-outline-secondary}
+
+:::
+
+:::
+
+## Privacy Statement
+
+Membership information will be used to facilitate
+communication, research collaborations, and working
+group activities. Email addresses will not be publicly
+displayed. Member profiles will only be published on
+our website with the member's permission.

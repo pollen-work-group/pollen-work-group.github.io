@@ -1,0 +1,18 @@
+
+---
+title: "Events"
+---
+
+## Upcoming Events
+
+Future meetings and webinars will be
+announced here.
+
+## Past Events
+
+### AGU26 Pollen Working Group Meetup
+
+December 2026
+
+[Meeting highlights](posts/2026-12-agu-meetup/index.qmd)
+

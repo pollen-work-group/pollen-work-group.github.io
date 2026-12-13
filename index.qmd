@@ -1,0 +1,76 @@
+
+---
+title: ""
+page-layout: full
+title-block-style: none
+
+listing:
+  - id: latest-news
+    contents: posts
+    sort: "date desc"
+    type: grid
+    grid-columns: 3
+    max-items: 3
+    image-height: "200px"
+    image-placeholder: images/front_grid_1.jpg
+    fields: [image, date, title, description]
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    page-size: 3
+---
+
+
+::::: {.hero-banner}
+
+:::: {.hero-layout}
+
+::: {.hero-text}
+
+## Connecting the global pollen research community
+
+Advancing pollen monitoring, modeling, forecasting,
+and public health research through interdisciplinary
+collaboration.
+
+[Join Our Network](join.qmd){.btn .btn-light .btn-lg}
+
+:::
+
+::: {.hero-photos}
+
+![](images/front_grid_1.jpg){.hero-photo}
+
+![](images/front_grid_2.png){.hero-photo}
+
+![](images/front_grid_3.jpg){.hero-photo}
+
+![](images/front_grid_4.png){.hero-photo}
+
+:::
+
+::::
+
+:::::
+
+
+## Welcome
+
+Established in 2024, the Pollen Working Group brings together researchers,
+government scientists, healthcare professionals,
+and industry partners interested in airborne pollen
+and its impacts on human health and the environment.
+
+
+## Latest News
+
+### Pollen Working Group Meetup at AGU26
+
+Thank you to everyone who joined our meetup
+and shared their exciting pollen-related research.
+
+[Read more](posts/2026-12-agu-meetup/index.qmd)
+
+[View all news](news.qmd){.btn .btn-outline-success}
+
+

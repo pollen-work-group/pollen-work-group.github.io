@@ -1,0 +1,23 @@
+
+---
+title: "News and Updates"
+
+listing:
+  contents: posts
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  image-height: "200px"
+  image-placeholder: posts/2026-12-agu-meetup/agu26_meet_up_photo.jpg
+  fields: [image, date, title, description, categories]
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  page-size: 9
+
+page-layout: full
+---
+
+Stay connected with the latest activities, research 
+highlights, publications, and announcements from 
+the Pollen Working Group.

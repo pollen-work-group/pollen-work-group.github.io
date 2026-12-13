@@ -1,0 +1,101 @@
+
+---
+title: "Members"
+page-layout: full
+---
+
+Meet the researchers contributing to the Pollen Working Group
+and advancing interdisciplinary pollen science.
+
+## Leading Members
+
+:::: {.leading-member-grid}
+
+::: {.member-card}
+
+![](images/members/jschnell.jpg){.member-photo}
+
+### Jordan Schnell, PhD
+
+::: {.member-affiliation}
+Cooperative Institute for Research in Environmental Sciences
+(CIRES) / NOAA
+:::
+
+Jordan Schnell is a founder of the Pollen Working Group.
+He is a research scientist at the Cooperative Institute
+for Research in Environmental Sciences (CIRES), working
+at the NOAA Global Systems Laboratory. He led the
+development of NOAA's 3-km pollen forecasting system.
+
+[Google Scholar](https://scholar.google.com/){target="_blank"}
+
+:::
+
+::: {.member-card}
+
+![](images/members/Zhang_Xueying_square.jpg){.member-photo}
+
+### Xueying Zhang, PhD
+
+::: {.member-affiliation}
+Baylor College of Medicine
+:::
+
+Xueying Zhang created this website. She is an Assistant Professor at Baylor College of Medicine.
+She applied dispersion models in pollen prediction.
+
+
+[Group website](https://sites.google.com/view/xueying-zhangs-home/home){target="_blank"}
+
+:::
+
+::::
+
+## Current Members
+
+:::: {.current-member-grid}
+
+::: {.member-card}
+
+![](images/members/member3.jpg){.member-photo}
+
+### Member Name
+
+::: {.member-affiliation}
+University / Institution
+:::
+
+Short introduction and research interests.
+
+:::
+
+::: {.member-card}
+
+![](images/members/member4.jpg){.member-photo}
+
+### Member Name
+
+::: {.member-affiliation}
+University / Institution
+:::
+
+Short introduction and research interests.
+
+:::
+
+::: {.member-card}
+
+![](images/members/member5.jpg){.member-photo}
+
+### Member Name
+
+::: {.member-affiliation}
+University / Institution
+:::
+
+Short introduction and research interests.
+
+:::
+
+::::

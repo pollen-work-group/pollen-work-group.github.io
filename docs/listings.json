@@ -1,0 +1,16 @@
+[
+  {
+    "listing": "/news.html",
+    "items": [
+      "/posts/2026-12-12-egu/index.html",
+      "/posts/2026-12-agu-meetup/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/2026-12-12-egu/index.html",
+      "/posts/2026-12-agu-meetup/index.html"
+    ]
+  }
+]

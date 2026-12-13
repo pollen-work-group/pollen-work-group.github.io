@@ -1,0 +1,46 @@
+
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Pollen Working Group"
+  site-url: https://pollen-work-group.github.io
+  search: true
+
+  navbar:
+    background: "#234b39"
+    foreground: white
+
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: news.qmd
+        text: News
+      - href: members.qmd
+        text: Members
+      - href: research.qmd
+        text: Research
+      - href: events.qmd
+        text: Events
+      - href: resources.qmd
+        text: Resources
+      - href: join.qmd
+        text: Join Us
+
+    right:
+      - icon: github
+        href: https://github.com/pollen-work-group
+
+  page-footer:
+    left: "Pollen Working Group"
+    right: "Advancing pollen research together"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+

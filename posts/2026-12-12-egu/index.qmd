@@ -1,0 +1,14 @@
+---
+title: "Pollen Working Group Meetup at EGU27 (Planning)"
+author: "Xueying Zhang"
+date: 2026-12-12
+description: "Building on the success of our AGU26 meetup, we are planning another in-person gathering at EGU27."
+image: EGU27_logo.jpg
+categories:
+  - In-person meetup
+---
+
+Following our successful meetup at AGU26, we are excited
+to plan another Pollen Working Group meetup during EGU27. Meeting location and date/time will be distributed within Pollen Work Group via email.
+
+Stay tuned.

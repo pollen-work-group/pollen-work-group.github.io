@@ -1,23 +1,154 @@
 
 ---
 title: "Research and Publications"
+page-layout: full
+toc: true
+execute:
+  echo: false
+  warning: false
+  message: false
 ---
+
+Explore recent pollen-related publications contributed by 
+members of the Pollen Working Group. Publications are 
+retrieved from members' ORCIDs.
+
+```{r}
+library(readr)
+library(dplyr)
+library(stringr)
+library(htmltools)
+
+pub <- read_csv(
+  "data/publications.csv",
+  show_col_types = FALSE
+) %>%
+  arrange(desc(Year), desc(Date))
+
+n_pub <- nrow(pub)
+
+member_names <- unlist(
+  strsplit(
+    na.omit(pub$Member),
+    ";\\s*"
+  )
+)
+
+n_members <- length(
+  unique(member_names[nzchar(member_names)])
+)
+
+browsable(
+  div(
+    class = "publication-stats",
+
+    div(
+      class = "publication-stat",
+      div(class = "stat-number", n_pub),
+      div(class = "stat-label", "Publications")
+    ),
+
+    div(
+      class = "publication-stat",
+      div(class = "stat-number", n_members),
+      div(class = "stat-label", "Contributing Members")
+    )
+  )
+)
+```
+
 
 ## Recent Publications
 
-This page will highlight pollen-related
-publications contributed by our members.
+```{r}
+#| results: asis
+#| echo: false
 
-## Research Projects
+years <- sort(
+  unique(na.omit(pub$Year)),
+  decreasing = TRUE
+)
 
-We welcome contributions related to:
+for (yr in years) {
 
-- Pollen monitoring
-- Pollen forecasting
-- Atmospheric dispersion
-- Exposure assessment
-- Climate change
-- Environmental epidemiology
-- Allergy and asthma
-- Public health interventions
+  cat("\n\n### ", yr, "\n\n", sep = "")
 
+  year_pub <- pub %>%
+    filter(Year == yr)
+
+  for (i in seq_len(nrow(year_pub))) {
+
+    p <- year_pub[i, ]
+
+    # Generate publication link
+    link <- p$DOI
+
+    if (is.na(link) || !nzchar(link)) {
+      link <- p$OpenAlex_ID
+    }
+
+    if (!is.na(link) && nzchar(link)) {
+
+      if (!grepl("^https?://", link)) {
+        link <- paste0("https://doi.org/", link)
+      }
+
+      title_element <- tags$a(
+        href = link,
+        target = "_blank",
+        rel = "noopener noreferrer",
+        p$Title
+      )
+
+    } else {
+
+      title_element <- p$Title
+
+    }
+
+    # Generate publication card
+    publication_card <- div(
+      class = "publication-card",
+
+      div(
+        class = "publication-title",
+        title_element
+      ),
+
+      div(
+        class = "publication-authors",
+        p$Authors
+      ),
+
+      div(
+        class = "publication-journal",
+        paste0(
+          if (!is.na(p$Journal)) p$Journal else "",
+          " (", p$Year, ")"
+        )
+      ),
+
+      div(
+        class = "publication-member",
+        tags$strong("Group members: "),
+        p$Member
+      )
+    )
+
+    # Explicitly render as raw HTML
+    cat("\n\n```{=html}\n")
+    cat(as.character(publication_card))
+    cat("\n```\n\n")
+  }
+}
+```
+
+
+## Contribute Your Publications
+
+We encourage members to provide their ORCID identifiers 
+so that their pollen-related publications can be included 
+on this page.
+
+If a publication is missing or incorrectly listed, please 
+contact Xueying Zhang or Jordan Schnell.

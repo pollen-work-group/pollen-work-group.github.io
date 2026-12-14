@@ -55,7 +55,7 @@ If you no longer wish to receive announcements from
 the Pollen Working Group, please contact us to remove
 your email address from our mailing list.
 
-[Unsubscribe](mailto:YOUR_EMAIL?subject=Pollen%20Working%20Group%20Unsubscribe%20Request){.btn .btn-outline-secondary}
+[Unsubscribe](mailto:zxy1219@gmail.com?subject=Pollen%20Working%20Group%20Unsubscribe%20Request){.btn .btn-outline-secondary}
 
 :::
 

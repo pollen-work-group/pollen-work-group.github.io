@@ -1,18 +1,223 @@
 
----
-title: "Events"
----
+## Monthly Seminars
 
-## Upcoming Events
+We host monthly online seminars on the last Wednesday of each month. Our seminar series provides a platform for researchers to share recent findings in pollen science.
 
-Future meetings and webinars will be
-announced here.
+**Call for Speakers:** We are always looking for speakers. If you are interested in presenting at an upcoming seminar, please contact Jordan Schnell or Xueying Zhang. We welcome speakers from all disciplines and career stages.
 
-## Past Events
+:::::: {.callout-note collapse="false" appearance="simple" icon="false"}
 
-### AGU26 Pollen Working Group Meetup
+## 2026 Seminars
 
-December 2026
+::::: {.seminar-list}
 
-[Meeting highlights](posts/2026-12-agu-meetup/index.qmd)
+:::: {.seminar-item}
+
+::: {.seminar-date}
+
+**Sep**
+
+23
+
+2026
+
+:::
+
+::: {.seminar-details}
+
+#### Title: Analysis of airborne weed pollen concentrations in Raleigh, North Carolina using different synoptic weather typing schemes
+
+**Christopher Elcik, PhD**
+
+Assistant Professor of Meteorology for the Department of Geography and Geosciences at Salisbury University
+
+:::
+
+::::
+
+:::: {.seminar-item}
+
+::: {.seminar-date}
+
+**Aug**
+
+26
+
+2026
+
+:::
+
+::: {.seminar-details}
+
+#### Title: Literature Review on Comparing Automated Sensors with Traditional Measurements
+
+**Xueying Zhang, PhD**
+
+Assistant Professor at Baylor College of Medicine
+
+:::
+
+::::
+
+:::: {.seminar-item}
+
+::: {.seminar-date}
+
+**Jun**
+
+24
+
+2026
+
+:::
+
+::: {.seminar-details}
+
+#### Title: RAP-Chem experimental pollen forecasts for the 2025 season
+
+**Jordan Schnell, PhD**
+
+NOAA
+
+:::
+
+::::
+
+:::: {.seminar-item}
+
+::: {.seminar-date}
+
+**May**
+
+27
+
+2026
+
+:::
+
+::: {.seminar-details}
+
+#### Title: Toward Better Pollen Forecasts: Evaluating Commercial Forecast Accuracy and Remote Sensing Detection of Pollen Cones
+
+**Yuxia Liu, PhD**
+
+Cornell University
+
+:::
+
+::::
+
+:::: {.seminar-item}
+
+::: {.seminar-date}
+
+**Apr**
+
+22
+
+2026
+
+:::
+
+::: {.seminar-details}
+
+#### Title: When Pollen Is Rare: Deep Learning Under Data Scarcity
+
+**Masoud Rostami, PhD**
+
+Assistant Professor at Division of Data Science, College of Science, The University of Texas at Arlington
+
+:::
+
+::::
+
+:::: {.seminar-item}
+
+::: {.seminar-date}
+
+**Feb**
+
+25
+
+2026
+
+:::
+
+::: {.seminar-details}
+
+#### Title: Modeling Daily Taxa-specific Pollen at 1-km Resolution in Atlanta, GA Using Machine Learning
+
+**Xueying Zhang, PhD**
+
+Assistant Professor at Baylor College of Medicine
+
+:::
+
+::::
+
+:::: {.seminar-item}
+::: {.seminar-date}
+
+**Jan**
+
+28
+
+2026
+
+:::
+
+::: {.seminar-details}
+
+#### Title: Biological changes, political ideology, and scientific communication shape human perceptions of pollen seasons
+
+**Yiluan Song, PhD**
+
+Assistant Professor at University of Pittsburgh
+
+:::
+
+::::
+
+:::: {.seminar-item}
+
+::::
+
+:::::
+
+::::::
+
+
+:::::: {.callout-note collapse="true" appearance="simple" icon="false"}
+
+## 2025 Seminars
+
+::::: {.seminar-list}
+
+:::: {.seminar-item}
+
+::: {.seminar-date}
+
+**Mar**
+
+26
+
+2025
+
+:::
+
+::: {.seminar-details}
+
+#### Title: Improved methods for pollen detection in urban areas
+
+**Ben Swanson, PhD**
+
+CloudSci
+
+::::
+
+:::::
+
+::::::
+
+:::::: {.callout-note collapse="true" appearance="simple" icon="false"}
 

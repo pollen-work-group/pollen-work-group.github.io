@@ -317,3 +317,257 @@ h1, h2, h3 {
     height: 2100px;
   }
 }
+
+
+
+/* =========================================
+   Events and Seminar Archive
+   ========================================= */
+
+.event-card {
+  background-color: #f5f8f5;
+  border: 1px solid #dce6df;
+  border-left: 4px solid #204b39;
+  border-radius: 8px;
+  padding: 25px;
+  margin: 20px 0 30px 0;
+}
+
+.event-card h3 {
+  color: #204b39;
+  margin-top: 10px;
+}
+
+.event-date-label {
+  font-size: 0.9rem;
+  color: #63796b;
+  font-weight: 500;
+}
+
+/* Seminar archive */
+
+.seminar-list {
+  margin: 20px 0 35px 0;
+}
+
+.seminar-item {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  gap: 25px;
+  align-items: start;
+  padding: 22px 0;
+  border-bottom: 1px solid #e0e6e1;
+}
+
+/* Calendar-style date */
+
+.seminar-date {
+  background-color: #edf3ee;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  color: #204b39;
+  line-height: 1.4;
+}
+
+.seminar-date p {
+  margin: 3px 0;
+}
+
+.seminar-date p:nth-child(2) {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.seminar-date p:last-child {
+  font-size: 0.85rem;
+}
+
+/* Seminar title and speaker */
+
+.seminar-details h4 {
+  color: #204b39;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.seminar-details p {
+  margin-bottom: 5px;
+  line-height: 1.6;
+}
+
+.seminar-details a,
+.event-card a {
+  color: #286749;
+  font-weight: 500;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .seminar-item {
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .seminar-details h4 {
+    font-size: 1.1rem;
+  }
+
+  .event-card {
+    padding: 18px;
+  }
+}
+
+/* Collapsible seminar archive */
+
+.callout:has(.seminar-list) {
+  border: 1px solid #dce6df !important;
+  border-radius: 8px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.callout:has(.seminar-list) .callout-header {
+  background-color: #edf3ee !important;
+  color: #204b39;
+  padding: 15px 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.callout:has(.seminar-list) .callout-body {
+  padding: 10px 25px;
+}
+
+.callout:has(.seminar-list) .seminar-item:last-child {
+  border-bottom: none;
+}
+
+.callout:has(.seminar-list) .callout-header:hover {
+  background-color: #dfece3 !important;
+}
+
+
+/* =========================================
+   Research and Publications Page
+   ========================================= */
+
+/* Statistics banners */
+
+.publication-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 15px 0 25px;
+}
+
+.publication-stat {
+  background-color: #edf3ef;
+  border-radius: 8px;
+  padding: 12px 20px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #204b39;
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #52685c;
+  margin-top: 4px;
+}
+
+/* Individual publications */
+
+.publication-card {
+  padding: 12px 0;
+  margin-bottom: 8px;
+  border: none;
+  border-bottom: 1px solid #dce5df;
+  border-radius: 0;
+  background-color: transparent;
+  overflow-wrap: anywhere;
+}
+
+.publication-card:hover {
+  background-color: transparent;
+}
+
+/* Publication title */
+
+.publication-title {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 5px;
+}
+
+.publication-title a {
+  color: #204b39;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.publication-title a:hover {
+  color: #39805c;
+  text-decoration: underline;
+}
+
+/* Authors */
+
+.publication-authors {
+  font-size: 14px;
+  color: #444444;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+/* Journal */
+
+.publication-journal {
+  font-size: 14px;
+  font-style: italic;
+  color: #52685c;
+  margin-bottom: 4px;
+}
+
+/* Group member information */
+
+.publication-member {
+  font-size: 12px;
+  color: #52685c;
+  background-color: transparent;
+  padding: 0;
+  margin-top: 3px;
+}
+
+/* Highlight member names */
+
+.publication-authors strong {
+  color: #204b39;
+  font-weight: 700;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .publication-title {
+    font-size: 16px;
+  }
+
+  .stat-number {
+    font-size: 24px;
+  }
+
+  .publication-stat {
+    padding: 10px;
+  }
+}

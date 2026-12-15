@@ -45,7 +45,6 @@ Baylor College of Medicine
 Xueying Zhang created this website. She is an Assistant Professor at Baylor College of Medicine.
 She applied dispersion models in pollen prediction.
 
-
 [Group website](https://sites.google.com/view/xueying-zhangs-home/home){target="_blank"}
 
 :::
@@ -54,9 +53,39 @@ She applied dispersion models in pollen prediction.
 
 ## Current Members
 
+```{=html}
+<div class="member-search-container">
+
+  <div class="member-search-row">
+
+    <input
+      type="search"
+      id="memberSearch"
+      placeholder="Search by name, institution, or research interests..."
+      aria-label="Search current members"
+    >
+
+    <button type="button" id="memberSearchButton">
+      Search
+    </button>
+
+    <button type="button" id="memberClearButton">
+      Clear
+    </button>
+
+  </div>
+
+  <div class="member-search-info">
+    <span id="memberCount" aria-live="polite"></span>
+    <span>Sorted by last name (A–Z)</span>
+  </div>
+
+</div>
+```
+
 :::: {.current-member-grid}
 
-::: {.member-card}
+::: {.member-card data-lastname="Zhu"}
 
 ![](images/members/kai-zhu_photo.jpg){.member-photo}
 
@@ -70,7 +99,7 @@ Dr. Zhu's group studies the drivers and consequences of biodiversity and ecosyst
 
 :::
 
-::: {.member-card}
+::: {.member-card data-lastname="Name"}
 
 ![](images/members/members4.jpg){.member-photo}
 
@@ -84,7 +113,7 @@ Short introduction and research interests.
 
 :::
 
-::: {.member-card}
+::: {.member-card data-lastname="Name"}
 
 ![](images/members/member5.jpg){.member-photo}
 
@@ -99,3 +128,222 @@ Short introduction and research interests.
 :::
 
 ::::
+
+```{=html}
+<p id="noMembersFound" hidden>
+  No matching members found.
+</p>
+
+<style>
+
+.member-search-container {
+  margin: 20px 0 30px 0;
+}
+
+.member-search-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#memberSearch {
+  flex: 1;
+  min-width: 220px;
+  padding: 12px 16px;
+  font-size: 15px;
+  border: 1px solid #b8c9be;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #333333;
+}
+
+#memberSearch:focus {
+  outline: 2px solid #6b9c7c;
+  border-color: #39734d;
+}
+
+#memberSearchButton {
+  padding: 12px 22px;
+  background-color: #286749;
+  color: white;
+  border: 1px solid #286749;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#memberSearchButton:hover {
+  background-color: #1d5038;
+}
+
+#memberClearButton {
+  padding: 12px 18px;
+  background-color: #f1f5f2;
+  color: #286749;
+  border: 1px solid #b8c9be;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#memberClearButton:hover {
+  background-color: #e0ebe3;
+}
+
+.member-search-info {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #68756c;
+}
+
+.current-member-grid .member-card[hidden] {
+  display: none !important;
+}
+
+#noMembersFound {
+  text-align: center;
+  padding: 30px;
+  color: #68756c;
+}
+
+</style>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const grid = document.querySelector(".current-member-grid");
+  const searchInput = document.getElementById("memberSearch");
+  const searchButton = document.getElementById("memberSearchButton");
+  const clearButton = document.getElementById("memberClearButton");
+  const memberCount = document.getElementById("memberCount");
+  const noResults = document.getElementById("noMembersFound");
+
+  if (!grid || !searchInput) return;
+
+  const cards = Array.from(
+    grid.querySelectorAll(".member-card")
+  );
+
+  // Get the member's full name
+  function getName(card) {
+    const heading = card.querySelector("h3");
+    return heading ? heading.textContent.trim() : "";
+  }
+
+  // Get the member's last name
+  function getLastName(card) {
+
+    if (card.dataset.lastname) {
+      return card.dataset.lastname.trim();
+    }
+
+    const name = getName(card).split(",")[0].trim();
+
+    return name.split(/\s+/).pop() || "";
+  }
+
+  // Sort members alphabetically by last name
+  cards.sort(function (a, b) {
+
+    const lastNameComparison = getLastName(a).localeCompare(
+      getLastName(b),
+      "en",
+      { sensitivity: "base" }
+    );
+
+    if (lastNameComparison !== 0) {
+      return lastNameComparison;
+    }
+
+    return getName(a).localeCompare(
+      getName(b),
+      "en",
+      { sensitivity: "base" }
+    );
+
+  });
+
+  // Reorder the existing member cards
+  cards.forEach(function (card) {
+    grid.appendChild(card);
+  });
+
+  // Normalize search text
+  function normalizeText(text) {
+    return text
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  }
+
+  // Search and filter members
+  function filterMembers() {
+
+    const query = normalizeText(searchInput.value);
+    const terms = query.split(/\s+/).filter(Boolean);
+
+    let visibleCount = 0;
+
+    cards.forEach(function (card) {
+
+      const content = normalizeText(card.textContent);
+
+      const matches = terms.every(function (term) {
+        return content.includes(term);
+      });
+
+      card.hidden = !matches;
+
+      if (matches) {
+        visibleCount++;
+      }
+
+    });
+
+    memberCount.textContent =
+      "Showing " + visibleCount + " of " +
+      cards.length + " members";
+
+    noResults.hidden = visibleCount !== 0;
+
+  }
+
+  // Search automatically while typing
+  searchInput.addEventListener("input", filterMembers);
+
+  // Search button
+  searchButton.addEventListener("click", filterMembers);
+
+  // Search using the Enter key
+  searchInput.addEventListener("keydown", function (event) {
+
+    if (event.key === "Enter") {
+      event.preventDefault();
+      filterMembers();
+    }
+
+  });
+
+  // Clear search
+  clearButton.addEventListener("click", function () {
+
+    searchInput.value = "";
+    filterMembers();
+    searchInput.focus();
+
+  });
+
+  // Initialize member count
+  filterMembers();
+
+});
+
+</script>
+```

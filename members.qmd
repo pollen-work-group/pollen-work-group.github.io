@@ -97,34 +97,38 @@ University of Michigan
 
 Dr. Zhu's group studies the drivers and consequences of biodiversity and ecosystem change.
 
+[Group Website](https://zhulab.seas.umich.edu/){target="_blank"}
+
 :::
 
-::: {.member-card data-lastname="Name"}
+::: {.member-card data-lastname="Liu"}
 
-![](images/members/members4.jpg){.member-photo}
+![](images/members/Yang_liu_images.jpg){.member-photo}
 
-### Member Name
+### Yang Liu
 
 ::: {.member-affiliation}
-University / Institution
+Emory University
 :::
 
-Short introduction and research interests.
+Dr. Liu's research focuses on using satellite remote sensing, spatial statistics, and machine learning to study air pollution, climate change, and human health.
 
+[Group Website](https://scholarblogs.emory.edu/remote-sensing-group/){target="_blank"}
 :::
 
-::: {.member-card data-lastname="Name"}
+::: {.member-card data-lastname="Steiner"}
 
-![](images/members/member5.jpg){.member-photo}
+![](images/members/Steiner_photo.png){.member-photo}
 
-### Member Name
+### Allison Steiner
 
 ::: {.member-affiliation}
-University / Institution
+University Of Michigan
 :::
 
-Short introduction and research interests.
+Dr.Steiner’s research focuses on the intersections between atmospheric chemistry and regional climate. She developed the PECM system that can estimate pollen emissions across geographic areas.
 
+[Group Website](https://steiner.engin.umich.edu/){target="_blank"}
 :::
 
 ::::

@@ -58,7 +58,7 @@ She applied dispersion models in pollen prediction.
 
 ::: {.member-card}
 
-![](images/members/kai-zhu.lsa-image-servlet.jpg.jpg){.member-photo}
+![](images/members/kai-zhu_photo.jpg){.member-photo}
 
 ### Kai Zhu
 
@@ -72,7 +72,7 @@ Dr. Zhu's group studies the drivers and consequences of biodiversity and ecosyst
 
 ::: {.member-card}
 
-![](images/members/member4.jpg){.member-photo}
+![](images/members/members4.jpg){.member-photo}
 
 ### Member Name
 

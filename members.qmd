@@ -85,6 +85,22 @@ She applied dispersion models in pollen prediction.
 
 :::: {.current-member-grid}
 
+::: {.member-card data-lastname="Katz"}
+
+![](images/members/dan-katz_photo.jpg){.member-photo}
+
+### Daniel Katz
+
+::: {.member-affiliation}
+Cornell University
+:::
+
+Dr. Katz's research focuses on both field and modeling of airborne pollen, by identifying plants with remote sensing, quantifying pollen phenology, and analyzing relevant health outcomes such as asthma.
+
+[Group Website](https://www.thekatzlab.com/){target="_blank"}
+
+:::
+
 ::: {.member-card data-lastname="Zhu"}
 
 ![](images/members/kai-zhu_photo.jpg){.member-photo}

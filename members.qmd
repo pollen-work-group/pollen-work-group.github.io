@@ -95,7 +95,7 @@ She applied dispersion models in pollen prediction.
 Cornell University
 :::
 
-Dr. Katz's research focuses on both field and modeling of airborne pollen, by identifying plants with remote sensing, quantifying pollen phenology, and analyzing relevant health outcomes such as asthma.
+Dr. Katz's research focuses on both field and modeling of airborne pollen, by identifying plants with remote sensing and quantifying pollen phenology. He also studies pollen-related health outcomes such as asthma.
 
 [Group Website](https://www.thekatzlab.com/){target="_blank"}
 
@@ -139,7 +139,7 @@ Dr. Liu's research focuses on using satellite remote sensing, spatial statistics
 ### Allison L. Steiner
 
 ::: {.member-affiliation}
-University Of Michigan
+University of Michigan
 :::
 
 Dr. Steiner’s research focuses on the intersections between atmospheric chemistry and regional climate. She developed the PECM system that can estimate pollen emissions across geographic areas.

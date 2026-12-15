@@ -60,10 +60,10 @@ She applied dispersion models in pollen prediction.
 
 ![](images/members/member3.jpg){.member-photo}
 
-### Member Name
+### Kai Zhu
 
 ::: {.member-affiliation}
-University / Institution
+University of Michigan
 :::
 
 Short introduction and research interests.

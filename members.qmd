@@ -58,7 +58,7 @@ She applied dispersion models in pollen prediction.
 
 ::: {.member-card}
 
-![](images/members/member3.jpg){.member-photo}
+![](images/members/kai-zhu.lsa-image-servlet.jpg.jpg){.member-photo}
 
 ### Kai Zhu
 
@@ -66,7 +66,7 @@ She applied dispersion models in pollen prediction.
 University of Michigan
 :::
 
-Short introduction and research interests.
+Dr. Zhu's group studies the drivers and consequences of biodiversity and ecosystem change.
 
 :::
 

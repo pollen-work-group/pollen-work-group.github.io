@@ -147,6 +147,20 @@ Dr. Steiner’s research focuses on the intersections between atmospheric chemis
 [Group Website](https://steiner.engin.umich.edu/){target="_blank"}
 :::
 
+::: {.member-card data-lastname="Song"}
+
+![](images/members/Song_Yiluan.jpg){.member-photo}
+
+### Yiluan Song
+
+::: {.member-affiliation}
+Pittsburg University
+:::
+
+[Group Website](https://yiluansong.github.io/){target="_blank"}
+
+:::
+
 ::::
 
 ```{=html}

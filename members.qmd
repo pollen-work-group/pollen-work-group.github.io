@@ -161,6 +161,104 @@ Pittsburg University
 
 :::
 
+::: {.member-card data-lastname="Elcik"}
+
+![](images/members/Elcik_Christopher.jpg){.member-photo}
+
+### Christopher Elcik
+
+::: {.member-affiliation}
+Salisbury University
+:::
+
+[ORCID](https://orcid.org/0000-0001-5575-5011){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Liu"}
+
+![](images/members/Liu_Yuxia.jpg){.member-photo}
+
+### Yuxia Liu
+
+::: {.member-affiliation}
+Cornell University
+:::
+
+[Group Website](https://www.thekatzlab.com/){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Zhang"}
+
+![](images/members/Zhang_Yingxiao.jpg){.member-photo}
+
+### Yingxiao Zhang
+
+::: {.member-affiliation}
+National Center for Atmospheric Research
+:::
+
+[Group Website](https://yingxz.github.io/){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Klein"}
+
+![](images/members/Klein_Kris.jpg){.member-photo}
+
+### Kris Klein
+
+::: {.member-affiliation}
+Airevo by Pollen Sense
+:::
+
+[LinkedIn](https://www.linkedin.com/in/krisklein/){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Campbell"}
+
+![](images/members/Campbell_Alton.jpg){.member-photo}
+
+### Alton Campbell
+
+::: {.member-affiliation}
+Airevo by Pollen Sense
+:::
+
+[LinkedIn](https://www.linkedin.com/in/alton-campbell/){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Allan"}
+
+![](images/members/Allan_Nathan.jpg){.member-photo}
+
+### Nathan Allan
+
+::: {.member-affiliation}
+Airevo by Pollen Sense
+:::
+
+[LinkedIn](https://www.linkedin.com/in/nathanallan/){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Du"}
+
+![](images/members/Du_Qiuyan.jpg){.member-photo}
+
+### Qiuyan Du
+
+::: {.member-affiliation}
+University of Michigan
+:::
+
+[Group Website](https://steiner.engin.umich.edu/){target="_blank"}
+
+:::
+
 ::::
 
 ```{=html}

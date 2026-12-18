@@ -157,6 +157,8 @@ Dr. Steiner’s research focuses on the intersections between atmospheric chemis
 Pittsburg University
 :::
 
+Dr. Song studies how plant phenology respond to climate change and influences pollen exposure using large observational datasets and a combination of statistical and mechanistic methods.
+
 [Group Website](https://yiluansong.github.io/){target="_blank"}
 
 :::
@@ -170,6 +172,8 @@ Pittsburg University
 ::: {.member-affiliation}
 Salisbury University
 :::
+
+Much of my research involves identifying the relationships between the environment and human health. In particular, I have sought out to uncover the link between synoptic weather types and different forms of pain (e.g., migraine, fibromyalgia, rheumatoid arthritis, osteoarthritis, and general back pain). Additionally, my recent work focuses on the synoptic environment's impact on pollen concentrations. My ultimate goal is to use this information to develop weather-based human health forecasts.
 
 [ORCID](https://orcid.org/0000-0001-5575-5011){target="_blank"}
 
@@ -199,13 +203,15 @@ Cornell University
 National Center for Atmospheric Research
 :::
 
+Dr. Zhang's research focuses on using data analysis, numerical modeling, and remote sensing to understand global changes in pollen concentrations and their impacts on cloud processes and public health.
+
 [Group Website](https://yingxz.github.io/){target="_blank"}
 
 :::
 
 ::: {.member-card data-lastname="Klein"}
 
-![](images/members/Klein_Kris.jpg){.member-photo}
+![](images/members/Klein_Kris.png){.member-photo}
 
 ### Kris Klein
 
@@ -219,7 +225,7 @@ Airevo by Pollen Sense
 
 ::: {.member-card data-lastname="Campbell"}
 
-![](images/members/Campbell_Alton.jpg){.member-photo}
+![](images/members/Campbell_Alton.png){.member-photo}
 
 ### Alton Campbell
 
@@ -256,6 +262,22 @@ University of Michigan
 :::
 
 [Group Website](https://steiner.engin.umich.edu/){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Rostami"}
+
+![](images/members/Rostami_Masoud.jpg){.member-photo}
+
+### Masoud Rostami
+
+::: {.member-affiliation}
+The University of Texas at Arlington
+:::
+
+My research focuses on advancing trustworthy, explainable, and responsible AI for scientific discovery across ecology and environmental sciences. I develop reliable AI methods for pollen identification, botanical origin determination, honey quality and authenticity assessment, and broader ecological applications, including biodiversity, ecosystem dynamics, and environmental change. My work integrates multimodal learning, uncertainty quantification, and human expertise to improve the reliability, transparency, and scientific validity of AI-driven research.
+
+[Google Scholar](https://scholar.google.com/citations?user=dxP_YscAAAAJ&hl=en){target="_blank"}
 
 :::
 

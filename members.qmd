@@ -175,7 +175,7 @@ Salisbury University
 
 Much of my research involves identifying the relationships between the environment and human health. In particular, I have sought out to uncover the link between synoptic weather types and different forms of pain (e.g., migraine, fibromyalgia, rheumatoid arthritis, osteoarthritis, and general back pain). Additionally, my recent work focuses on the synoptic environment's impact on pollen concentrations. My ultimate goal is to use this information to develop weather-based human health forecasts.
 
-[ORCID](https://orcid.org/0000-0001-5575-5011){target="_blank"}
+[Webpage](https://www.salisbury.edu/faculty-and-staff/cjelcik){target="_blank"}
 
 :::
 
@@ -296,6 +296,21 @@ Her research focuses on palynology, pollination ecology, biodiversity, and plant
 [Google Scholar](https://scholar.google.com/citations?user=qGO_vAQAAAAJ&hl=en){target="_blank"}
 
 :::
+
+::: {.member-card data-lastname="Kayastha"}
+
+![](images/members/Kayastha_Sagun.jpg){.member-photo}
+
+### Sagun Kayastha
+
+::: {.member-affiliation}
+Pollen Sense Inc
+:::
+
+[LinkedIn](https://www.linkedin.com/in/sagunkayastha/){target="_blank"}
+
+:::
+
 
 ::::
 

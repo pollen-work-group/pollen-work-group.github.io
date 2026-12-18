@@ -281,6 +281,22 @@ My research focuses on advancing trustworthy, explainable, and responsible AI fo
 
 :::
 
+::: {.member-card data-lastname="Balmaki"}
+
+![](images/members/Balmaki_Behnaz.jpg){.member-photo}
+
+### Behnaz Balmaki
+
+::: {.member-affiliation}
+Texas Woman's University
+:::
+
+Her research focuses on palynology, pollination ecology, biodiversity, and plant–pollinator interactions in a changing environment. She uses pollen analysis, microscopy, and ecological approaches to investigate pollen diversity, honey quality and botanical origin, and plant–pollinator interaction networks. Her broader research connects pollen science with biodiversity conservation, sustainable agriculture, and ecosystem health.
+
+[Google Scholar](https://scholar.google.com/citations?user=qGO_vAQAAAAJ&hl=en){target="_blank"}
+
+:::
+
 ::::
 
 ```{=html}

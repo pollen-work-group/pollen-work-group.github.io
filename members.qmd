@@ -311,6 +311,24 @@ Pollen Sense Inc.
 
 :::
 
+::: {.member-card data-lastname="Meng"}
+
+![](images/members/Meng_Liu.jpg){.member-photo}
+
+### Liu Meng
+
+::: {.member-affiliation}
+Vanderbilt University
+:::
+
+Dr. Meng’s research focuses on how environmental change and human activities, particularly urban warming and artificial light at night, influence pollen dynamics and associated human exposure across spatial scales.
+
+[Group Website](https://sites.google.com/view/linmeng/home){target="_blank"}
+
+:::
+
+
+
 ::::
 
 ```{=html}

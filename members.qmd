@@ -2,10 +2,10 @@
 ---
 title: "Members"
 page-layout: full
+anchor-sections: false
 ---
 
-Meet the researchers contributing to the Pollen Working Group
-and advancing interdisciplinary pollen science.
+Meet the researchers contributing to the Pollen Working Group and advancing interdisciplinary pollen science.
 
 ## Leading Members
 
@@ -22,13 +22,9 @@ Cooperative Institute for Research in Environmental Sciences
 (CIRES) / NOAA
 :::
 
-Jordan Schnell is a founder of the Pollen Working Group.
-He is a research scientist at the Cooperative Institute
-for Research in Environmental Sciences (CIRES), working
-at the NOAA Global Systems Laboratory. He led the
-development of NOAA's 3-km pollen forecasting system.
+Jordan Schnell is a founder of the Pollen Working Group. He is a research scientist at the Cooperative Institute for Research in Environmental Sciences (CIRES), working at the NOAA Global Systems Laboratory. He led the development of NOAA's 3-km pollen forecasting system.
 
-[Google Scholar](https://scholar.google.com/){target="_blank"}
+[Google Scholar](https://scholar.google.com/citations?user=nX-8dscAAAAJ&hl=en){target="_blank"}
 
 :::
 
@@ -42,8 +38,7 @@ development of NOAA's 3-km pollen forecasting system.
 Baylor College of Medicine
 :::
 
-Xueying Zhang created this website. She is an Assistant Professor at Baylor College of Medicine.
-She applied dispersion models in pollen prediction.
+Xueying Zhang created this website. She is an Assistant Professor at Baylor College of Medicine. She applied dispersion models in pollen prediction.
 
 [Group website](https://sites.google.com/view/xueying-zhangs-home/home){target="_blank"}
 
@@ -154,7 +149,7 @@ Dr. Steiner’s research focuses on the intersections between atmospheric chemis
 ### Yiluan Song
 
 ::: {.member-affiliation}
-Pittsburg University
+University of Pittsburgh
 :::
 
 Dr. Song studies how plant phenology respond to climate change and influences pollen exposure using large observational datasets and a combination of statistical and mechanistic methods.
@@ -173,7 +168,16 @@ Dr. Song studies how plant phenology respond to climate change and influences po
 Salisbury University
 :::
 
+::: {.bio-placeholder}
+{shortened bio}
+:::
+
+<details class="bio-details">
+<summary>Read full bio</summary>
+
 Much of my research involves identifying the relationships between the environment and human health. In particular, I have sought out to uncover the link between synoptic weather types and different forms of pain (e.g., migraine, fibromyalgia, rheumatoid arthritis, osteoarthritis, and general back pain). Additionally, my recent work focuses on the synoptic environment's impact on pollen concentrations. My ultimate goal is to use this information to develop weather-based human health forecasts.
+
+</details>
 
 [Webpage](https://www.salisbury.edu/faculty-and-staff/cjelcik){target="_blank"}
 

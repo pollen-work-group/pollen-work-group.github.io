@@ -364,16 +364,7 @@ Pollen Sense Inc.
 Vanderbilt University
 :::
 
-::: {.bio-placeholder}
-{shortened bio}
-:::
-
-<details class="bio-details">
-<summary>Read full bio</summary>
-
 Dr. Meng’s research focuses on how environmental change and human activities, particularly urban warming and artificial light at night, influence pollen dynamics and associated human exposure across spatial scales.
-
-</details>
 
 [Group Website](https://sites.google.com/view/linmeng/home){target="_blank"}
 

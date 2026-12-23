@@ -18,11 +18,23 @@ Meet the researchers contributing to the Pollen Working Group and advancing inte
 ### Jordan Schnell, PhD
 
 ::: {.member-affiliation}
-Cooperative Institute for Research in Environmental Sciences
-(CIRES) / NOAA
+Cooperative Institute for Research in Environmental Sciences (CIRES) / NOAA
 :::
 
-Jordan Schnell is a founder of the Pollen Working Group. He is a research scientist at the Cooperative Institute for Research in Environmental Sciences (CIRES), working at the NOAA Global Systems Laboratory. He led the development of NOAA's 3-km pollen forecasting system.
+::: {.bio-placeholder}
+{shortened bio}
+:::
+
+<details class="bio-details">
+<summary>Read full bio</summary>
+
+Jordan Schnell is a founder of the Pollen Working Group.
+He is a research scientist at the Cooperative Institute
+for Research in Environmental Sciences (CIRES), working
+at the NOAA Global Systems Laboratory. He led the
+development of NOAA's 3-km pollen forecasting system.
+
+</details>
 
 [Google Scholar](https://scholar.google.com/citations?user=nX-8dscAAAAJ&hl=en){target="_blank"}
 
@@ -90,7 +102,16 @@ Xueying Zhang created this website. She is an Assistant Professor at Baylor Coll
 Cornell University
 :::
 
+::: {.bio-placeholder}
+{shortened bio}
+:::
+
+<details class="bio-details">
+<summary>Read full bio</summary>
+
 Dr. Katz's research focuses on both field and modeling of airborne pollen, by identifying plants with remote sensing and quantifying pollen phenology. He also studies pollen-related health outcomes such as asthma.
+
+</details>
 
 [Group Website](https://www.thekatzlab.com/){target="_blank"}
 
@@ -279,7 +300,16 @@ University of Michigan
 The University of Texas at Arlington
 :::
 
+::: {.bio-placeholder}
+{shortened bio}
+:::
+
+<details class="bio-details">
+<summary>Read full bio</summary>
+
 My research focuses on advancing trustworthy, explainable, and responsible AI for scientific discovery across ecology and environmental sciences. I develop reliable AI methods for pollen identification, botanical origin determination, honey quality and authenticity assessment, and broader ecological applications, including biodiversity, ecosystem dynamics, and environmental change. My work integrates multimodal learning, uncertainty quantification, and human expertise to improve the reliability, transparency, and scientific validity of AI-driven research.
+
+</details>
 
 [Google Scholar](https://scholar.google.com/citations?user=dxP_YscAAAAJ&hl=en){target="_blank"}
 
@@ -295,7 +325,16 @@ My research focuses on advancing trustworthy, explainable, and responsible AI fo
 Texas Woman's University
 :::
 
+::: {.bio-placeholder}
+{shortened bio}
+:::
+
+<details class="bio-details">
+<summary>Read full bio</summary>
+
 Her research focuses on palynology, pollination ecology, biodiversity, and plant–pollinator interactions in a changing environment. She uses pollen analysis, microscopy, and ecological approaches to investigate pollen diversity, honey quality and botanical origin, and plant–pollinator interaction networks. Her broader research connects pollen science with biodiversity conservation, sustainable agriculture, and ecosystem health.
+
+</details>
 
 [Google Scholar](https://scholar.google.com/citations?user=qGO_vAQAAAAJ&hl=en){target="_blank"}
 
@@ -325,13 +364,20 @@ Pollen Sense Inc.
 Vanderbilt University
 :::
 
+::: {.bio-placeholder}
+{shortened bio}
+:::
+
+<details class="bio-details">
+<summary>Read full bio</summary>
+
 Dr. Meng’s research focuses on how environmental change and human activities, particularly urban warming and artificial light at night, influence pollen dynamics and associated human exposure across spatial scales.
+
+</details>
 
 [Group Website](https://sites.google.com/view/linmeng/home){target="_blank"}
 
 :::
-
-
 
 ::::
 
@@ -341,6 +387,49 @@ Dr. Meng’s research focuses on how environmental change and human activities, 
 </p>
 
 <style>
+
+.member-card .anchorjs-link,
+.member-card a.anchor-link,
+.member-card h3 > a[href^="#"] {
+  display: none !important;
+}
+
+.bio-placeholder {
+  font-style: italic;
+  color: #68756c;
+  margin-bottom: 6px;
+}
+
+.bio-details {
+  margin-bottom: 10px;
+}
+
+.bio-details summary {
+  cursor: pointer;
+  list-style: none;
+  font-family: inherit;
+  font-size: 0.9em;
+  font-weight: 400;
+  color: #68756c;
+}
+
+.bio-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.bio-details summary::before {
+  content: "\25B8";
+  display: inline-block;
+  margin-right: 0.6em;
+}
+
+.bio-details[open] summary::before {
+  content: "\25BE";
+}
+
+.bio-details summary:hover {
+  text-decoration: underline;
+}
 
 .member-search-container {
   margin: 20px 0 30px 0;

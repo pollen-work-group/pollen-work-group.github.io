@@ -462,7 +462,7 @@ Dr. Meng’s research focuses on how environmental change and human activities, 
 document.addEventListener("DOMContentLoaded", function () {
 
   // Automatically shorten biographies in both member grids.
-  const bioWordLimit = 30;
+  const bioWordLimit = 18;
   document.querySelectorAll(".member-card .member-bio").forEach(function (bio) {
     const fullText = bio.textContent.trim().replace(/\s+/g, " ");
     const words = fullText.split(/\s+/).filter(Boolean);

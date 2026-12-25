@@ -21,20 +21,13 @@ Meet the researchers contributing to the Pollen Working Group and advancing inte
 Cooperative Institute for Research in Environmental Sciences (CIRES) / NOAA
 :::
 
-::: {.bio-placeholder}
-{shortened bio}
-:::
-
-<details class="bio-details">
-<summary>Read full bio</summary>
-
+::: {.member-bio}
 Jordan Schnell is a founder of the Pollen Working Group.
 He is a research scientist at the Cooperative Institute
 for Research in Environmental Sciences (CIRES), working
 at the NOAA Global Systems Laboratory. He led the
 development of NOAA's 3-km pollen forecasting system.
-
-</details>
+:::
 
 [Google Scholar](https://scholar.google.com/citations?user=nX-8dscAAAAJ&hl=en){target="_blank"}
 
@@ -50,7 +43,9 @@ development of NOAA's 3-km pollen forecasting system.
 Baylor College of Medicine
 :::
 
+::: {.member-bio}
 Xueying Zhang created this website. She is an Assistant Professor at Baylor College of Medicine. She applied dispersion models in pollen prediction.
+:::
 
 [Group website](https://sites.google.com/view/xueying-zhangs-home/home){target="_blank"}
 
@@ -102,16 +97,9 @@ Xueying Zhang created this website. She is an Assistant Professor at Baylor Coll
 Cornell University
 :::
 
-::: {.bio-placeholder}
-{shortened bio}
-:::
-
-<details class="bio-details">
-<summary>Read full bio</summary>
-
+::: {.member-bio}
 Dr. Katz's research focuses on both field and modeling of airborne pollen, by identifying plants with remote sensing and quantifying pollen phenology. He also studies pollen-related health outcomes such as asthma.
-
-</details>
+:::
 
 [Group Website](https://www.thekatzlab.com/){target="_blank"}
 
@@ -127,7 +115,9 @@ Dr. Katz's research focuses on both field and modeling of airborne pollen, by id
 University of Michigan
 :::
 
+::: {.member-bio}
 Dr. Zhu's group studies the drivers and consequences of biodiversity and ecosystem change.
+:::
 
 [Group Website](https://zhulab.seas.umich.edu/){target="_blank"}
 
@@ -143,7 +133,9 @@ Dr. Zhu's group studies the drivers and consequences of biodiversity and ecosyst
 Emory University
 :::
 
+::: {.member-bio}
 Dr. Liu's research focuses on using satellite remote sensing, spatial statistics, and machine learning to study air pollution, climate change, and human health.
+:::
 
 [Group Website](https://scholarblogs.emory.edu/remote-sensing-group/){target="_blank"}
 :::
@@ -158,7 +150,9 @@ Dr. Liu's research focuses on using satellite remote sensing, spatial statistics
 University of Michigan
 :::
 
+::: {.member-bio}
 Dr. Steiner’s research focuses on the intersections between atmospheric chemistry and regional climate. She developed the PECM system that can estimate pollen emissions across geographic areas.
+:::
 
 [Group Website](https://steiner.engin.umich.edu/){target="_blank"}
 :::
@@ -173,7 +167,9 @@ Dr. Steiner’s research focuses on the intersections between atmospheric chemis
 University of Pittsburgh
 :::
 
+::: {.member-bio}
 Dr. Song studies how plant phenology respond to climate change and influences pollen exposure using large observational datasets and a combination of statistical and mechanistic methods.
+:::
 
 [Group Website](https://yiluansong.github.io/){target="_blank"}
 
@@ -189,16 +185,9 @@ Dr. Song studies how plant phenology respond to climate change and influences po
 Salisbury University
 :::
 
-::: {.bio-placeholder}
-{shortened bio}
-:::
-
-<details class="bio-details">
-<summary>Read full bio</summary>
-
+::: {.member-bio}
 Much of my research involves identifying the relationships between the environment and human health. In particular, I have sought out to uncover the link between synoptic weather types and different forms of pain (e.g., migraine, fibromyalgia, rheumatoid arthritis, osteoarthritis, and general back pain). Additionally, my recent work focuses on the synoptic environment's impact on pollen concentrations. My ultimate goal is to use this information to develop weather-based human health forecasts.
-
-</details>
+:::
 
 [Webpage](https://www.salisbury.edu/faculty-and-staff/cjelcik){target="_blank"}
 
@@ -228,7 +217,9 @@ Cornell University
 National Center for Atmospheric Research
 :::
 
+::: {.member-bio}
 Dr. Zhang's research focuses on using data analysis, numerical modeling, and remote sensing to understand global changes in pollen concentrations and their impacts on cloud processes and public health.
+:::
 
 [Group Website](https://yingxz.github.io/){target="_blank"}
 
@@ -300,16 +291,9 @@ University of Michigan
 The University of Texas at Arlington
 :::
 
-::: {.bio-placeholder}
-{shortened bio}
-:::
-
-<details class="bio-details">
-<summary>Read full bio</summary>
-
+::: {.member-bio}
 My research focuses on advancing trustworthy, explainable, and responsible AI for scientific discovery across ecology and environmental sciences. I develop reliable AI methods for pollen identification, botanical origin determination, honey quality and authenticity assessment, and broader ecological applications, including biodiversity, ecosystem dynamics, and environmental change. My work integrates multimodal learning, uncertainty quantification, and human expertise to improve the reliability, transparency, and scientific validity of AI-driven research.
-
-</details>
+:::
 
 [Google Scholar](https://scholar.google.com/citations?user=dxP_YscAAAAJ&hl=en){target="_blank"}
 
@@ -325,16 +309,9 @@ My research focuses on advancing trustworthy, explainable, and responsible AI fo
 Texas Woman's University
 :::
 
-::: {.bio-placeholder}
-{shortened bio}
-:::
-
-<details class="bio-details">
-<summary>Read full bio</summary>
-
+::: {.member-bio}
 Her research focuses on palynology, pollination ecology, biodiversity, and plant–pollinator interactions in a changing environment. She uses pollen analysis, microscopy, and ecological approaches to investigate pollen diversity, honey quality and botanical origin, and plant–pollinator interaction networks. Her broader research connects pollen science with biodiversity conservation, sustainable agriculture, and ecosystem health.
-
-</details>
+:::
 
 [Google Scholar](https://scholar.google.com/citations?user=qGO_vAQAAAAJ&hl=en){target="_blank"}
 
@@ -364,7 +341,9 @@ Pollen Sense Inc.
 Vanderbilt University
 :::
 
+::: {.member-bio}
 Dr. Meng’s research focuses on how environmental change and human activities, particularly urban warming and artificial light at night, influence pollen dynamics and associated human exposure across spatial scales.
+:::
 
 [Group Website](https://sites.google.com/view/linmeng/home){target="_blank"}
 
@@ -385,41 +364,20 @@ Dr. Meng’s research focuses on how environmental change and human activities, 
   display: none !important;
 }
 
-.bio-placeholder {
-  font-style: italic;
-  color: #68756c;
-  margin-bottom: 6px;
-}
-
-.bio-details {
-  margin-bottom: 10px;
-}
-
-.bio-details summary {
-  cursor: pointer;
-  list-style: none;
-  font-family: inherit;
-  font-size: 0.9em;
-  font-weight: 400;
-  color: #68756c;
-}
-
-.bio-details summary::-webkit-details-marker {
-  display: none;
-}
-
-.bio-details summary::before {
-  content: "\25B8";
-  display: inline-block;
-  margin-right: 0.6em;
-}
-
-.bio-details[open] summary::before {
-  content: "\25BE";
-}
-
-.bio-details summary:hover {
+.member-bio .bio-toggle {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #286749;
+  font: inherit;
   text-decoration: underline;
+  cursor: pointer;
+}
+
+.member-bio .bio-toggle:focus-visible {
+  outline: 2px solid #286749;
+  outline-offset: 3px;
 }
 
 .member-search-container {
@@ -502,6 +460,42 @@ Dr. Meng’s research focuses on how environmental change and human activities, 
 <script>
 
 document.addEventListener("DOMContentLoaded", function () {
+
+  // Automatically shorten biographies in both member grids.
+  const bioWordLimit = 30;
+  document.querySelectorAll(".member-card .member-bio").forEach(function (bio) {
+    const fullText = bio.textContent.trim().replace(/\s+/g, " ");
+    const words = fullText.split(/\s+/).filter(Boolean);
+    if (words.length <= bioWordLimit) return;
+
+    const preview = words.slice(0, bioWordLimit).join(" ");
+    const paragraph = document.createElement("p");
+    const text = document.createElement("span");
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "bio-toggle";
+    let expanded = false;
+
+    // Keep the full text in the DOM for member search, even when collapsed.
+    const remainder = document.createElement("span");
+    remainder.textContent = " " + words.slice(bioWordLimit).join(" ");
+    const ellipsis = document.createElement("span");
+    ellipsis.textContent = "…";
+    text.textContent = preview;
+    function updateBio() {
+      remainder.hidden = !expanded;
+      ellipsis.hidden = expanded;
+      toggle.textContent = expanded ? "Show less" : "Full bio";
+      toggle.setAttribute("aria-expanded", String(expanded));
+    }
+    toggle.addEventListener("click", function () {
+      expanded = !expanded;
+      updateBio();
+    });
+    paragraph.append(text, remainder, ellipsis, document.createTextNode(" "), toggle);
+    bio.replaceChildren(paragraph);
+    updateBio();
+  });
 
   const grid = document.querySelector(".current-member-grid");
   const searchInput = document.getElementById("memberSearch");

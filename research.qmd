@@ -8,9 +8,9 @@ execute:
   message: false
 ---
 
-Explore recent pollen-related publications contributed by 
+Explore pollen-related publications contributed by 
 members of the Pollen Working Group. Publications are 
-retrieved using members' ORCID identifiers.
+retrieved using members' ORCID identifiers. Countings start from 2024, the year that the Pollen Work Group began.
 
 ```{r}
 #| label: prepare-publications
@@ -231,7 +231,7 @@ browsable(
 ```{r}
 #| label: fig-publication-trends
 #| fig-width: 9
-#| fig-height: 4.8
+#| fig-height: 3
 #| fig-align: center
 #| out-width: "100%"
 #| fig-alt: "Annual pollen-related publication counts since 2024, showing total, within-group, and cross-institution publications."

@@ -10,8 +10,7 @@ in pollen research.
 
 ## Why Join?
 
-- Receive the invite of monthly meeting series.
-- Keep tuned for the recent meetings and webinars information.
+- Keep tuned for the recent meetings and monthly webinars information.
 - Connect with other pollen researchers.
 
 
@@ -19,8 +18,7 @@ in pollen research.
 ## Membership Registration
 
 We welcome new members from around the world who are
-interested in advancing pollen science and fostering
-interdisciplinary collaborations.
+interested in pollen-related science and technology.
 
 Please complete our online membership registration form
 by clicking the button below.
@@ -32,9 +30,11 @@ email to [Xueying Zhang](mailto:xueying.zhang@bcm.edu)
 with the following information:
 
 - Full name
-- Email address
+- Profile photo to display
 - Institution or organization
-- Research interests
+- Short bio
+- Your webpage (optional)
+- ORCID (for auto-scratch recent publications)
 
 We look forward to welcoming you to our growing pollen
 research community!

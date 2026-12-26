@@ -292,12 +292,6 @@ legend(
 par(old_par)
 ```
 
-Counts are annual, not cumulative. Publications with one listed member or
-members from the same institution/research group are counted as
-**individual / within group**. **Cross-institution** publications include
-collaborations between listed members from distinct institutions or research
-groups, based on their affiliations at the time of the work.
-
 ```{r}
 #| results: asis
 if (nrow(pending) > 0L) {
@@ -309,11 +303,6 @@ if (nrow(pending) > 0L) {
   )
 }
 ```
-
-These statistics describe coauthorship among listed members, not all
-coauthors of each paper. They do not necessarily indicate collaborations
-initiated through the Pollen Working Group. Counts reflect the available
-publication records; the latest year's count may be incomplete.
 
 ## Recent Publications
 

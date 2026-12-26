@@ -12,8 +12,6 @@ Explore recent pollen-related publications contributed by
 members of the Pollen Working Group. Publications are 
 retrieved using members' ORCID identifiers.
 
-## Publication Trends Since 2024
-
 ```{r}
 #| label: prepare-publications
 #| include: false
@@ -89,7 +87,7 @@ for (i in seq_len(nrow(member_corrections))) {
 # ================================================================
 # Review multi-member publications by DOI and paper-era affiliation.
 #
-# Individual / within group:
+# Within group:
 #   One listed member, OR the listed coauthors share an institution
 #   or the same research group when the work was conducted.
 #
@@ -236,7 +234,7 @@ browsable(
 #| fig-height: 4.8
 #| fig-align: center
 #| out-width: "100%"
-#| fig-alt: "Annual pollen-related publication counts since 2024, showing total, individual or within-group, and cross-institution publications."
+#| fig-alt: "Annual pollen-related publication counts since 2024, showing total, within-group, and cross-institution publications."
 
 # Base R graphics: no additional plotting packages required.
 cols <- c("#204D3D", "#0072B2", "#C46200")
@@ -284,7 +282,7 @@ for (i in c(2, 3, 1)) {
 
 legend(
   "top",
-  legend = c("Total", "Individual / within group", "Cross-institution"),
+  legend = c("Total", "Within group", "Cross-institution"),
   col = cols, lty = line_types, pch = symbols,
   lwd = 2.5, horiz = TRUE, bty = "n", cex = 0.82
 )

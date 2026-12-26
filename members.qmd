@@ -30,6 +30,7 @@ development of NOAA's 3-km pollen forecasting system.
 :::
 
 [Google Scholar](https://scholar.google.com/citations?user=nX-8dscAAAAJ&hl=en){target="_blank"}
+[Personal Website](https://gsl.noaa.gov/about/profiles/jordan-schnell/){target="_blank"}
 
 :::
 
@@ -47,6 +48,9 @@ Baylor College of Medicine
 Xueying Zhang created this website. She is an Assistant Professor at Baylor College of Medicine. She applied dispersion models in pollen prediction.
 :::
 
+[Google Scholar](https://scholar.google.com/citations?user=3SyYPE8AAAAJ&hl=en){target="_blank"}
+[LinkedIn](https://www.linkedin.com/in/xueying-zhang-9828054b/){target="_blank"}
+[Personal Website](https://www.bcm.edu/people-search/xueying-zhang-156681){target="_blank"}
 [Group website](https://sites.google.com/view/xueying-zhangs-home/home){target="_blank"}
 
 :::
@@ -358,6 +362,31 @@ Dr. Meng’s research focuses on how environmental change and human activities, 
 
 <style>
 
+.member-card .member-social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0 4px;
+}
+.member-card .member-social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: #286749;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.member-social-icon svg { width: 25px; height: 25px; display: block; }
+.member-card .member-social-icon.scholar { color: #4285f4; }
+.member-card .member-social-icon.linkedin { color: #0a66c2; }
+.member-card .member-social-icon.inactive { color: #bfc3c5; cursor: default; }
+.member-card a.member-social-icon:hover { background: #edf3ef; }
+.member-card a.member-social-icon:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+
 .member-card .anchorjs-link,
 .member-card a.anchor-link,
 .member-card h3 > a[href^="#"] {
@@ -460,6 +489,60 @@ Dr. Meng’s research focuses on how environmental change and human activities, 
 <script>
 
 document.addEventListener("DOMContentLoaded", function () {
+
+
+  // Replace recognized profile links with a fixed four-icon row.
+  const socialTypes = [
+    { key: "scholar", label: "Google Scholar", svg: '<path fill="currentColor" d="M12 2 0 10l12 8 12-8z"/><path fill="currentColor" d="M5 14v4c4 5 10 5 14 0v-4l-7 5z"/>' },
+    { key: "linkedin", label: "LinkedIn", svg: '<path fill="currentColor" d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V9h3zM6.5 7.5a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zM19 19h-3v-5.5c0-3-3-2.8-3 0V19h-3V9h3v1.4c1.5-2.5 6-2.7 6 2.6z"/>' },
+    { key: "personal", label: "Personal or institutional website", svg: '<circle cx="12" cy="7" r="4" fill="currentColor"/><path d="M4 22v-3a8 8 0 0 1 16 0v3z" fill="currentColor"/>' },
+    { key: "group", label: "Group website", svg: '<g fill="currentColor"><circle cx="5" cy="7" r="3"/><circle cx="19" cy="7" r="3"/><path d="M0 19v-3a5 5 0 0 1 7-4.6A8 8 0 0 0 5 19zM24 19v-3a5 5 0 0 0-7-4.6 8 8 0 0 1 2 7.6z"/><circle cx="12" cy="8" r="3.5"/><path d="M6 22v-3a6 6 0 0 1 12 0v3z"/></g>' }
+  ];
+  document.querySelectorAll(".member-card").forEach(function(card) {
+    const links = {};
+    const recognized = [];
+    card.querySelectorAll("a[href]").forEach(function(a) {
+      if (a.closest(".member-bio, h3, .member-affiliation")) return;
+      const label = a.textContent.trim().toLowerCase();
+      const url = new URL(a.href, document.baseURI);
+      if (!/^https?:$/.test(url.protocol)) return;
+      let key;
+      if (label === "google scholar" || url.hostname === "scholar.google.com") key = "scholar";
+      else if (label === "linkedin" || /(^|\.)linkedin\.com$/.test(url.hostname)) key = "linkedin";
+      else if (["group website", "lab website", "research group website"].includes(label)) key = "group";
+      else if (["personal website", "institutional webpage", "institutional website", "webpage", "personal webpage", "website"].includes(label)) key = "personal";
+      if (!key || links[key]) return;
+      links[key] = url.href;
+      recognized.push(a);
+    });
+    const row = document.createElement("div");
+    row.className = "member-social-links";
+    row.setAttribute("role", "group");
+    row.setAttribute("aria-label", "Professional profile links");
+    socialTypes.forEach(function(type) {
+      const href = links[type.key];
+      const icon = document.createElement(href ? "a" : "span");
+      icon.className = "member-social-icon " + type.key + (href ? "" : " inactive");
+      const label = type.label + (href ? "" : " (not available)");
+      icon.title = label;
+      icon.setAttribute("aria-label", label);
+      if (href) {
+        icon.href = href;
+        icon.target = "_blank";
+        icon.rel = "noopener noreferrer";
+      } else {
+        icon.setAttribute("role", "img");
+      }
+      icon.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + type.svg + '</svg>';
+      row.appendChild(icon);
+    });
+    recognized.forEach(function(a) {
+      const parent = a.parentElement;
+      a.remove();
+      if (parent.tagName === "P" && !parent.textContent.trim() && !parent.children.length) parent.remove();
+    });
+    card.appendChild(row);
+  });
 
   // Automatically shorten biographies only in the current member grid.
   const bioWordLimit = 18;

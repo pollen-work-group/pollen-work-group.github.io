@@ -45,7 +45,7 @@ Baylor College of Medicine
 :::
 
 ::: {.member-bio}
-Xueying Zhang created this website. She is an Assistant Professor at Baylor College of Medicine. She applied dispersion models in pollen prediction.
+Xueying Zhang created this website. She is an Assistant Professor and Environmental Epidemiologist at Baylor College of Medicine. Her research focuses on geospatial modeling of various airborne pollutants and aeroallergens, including pollen. She leads a multi-site pollen monitoring network in Houston and investigates the respiratory health effects of ambient pollen exposure in children.
 :::
 
 [Google Scholar](https://scholar.google.com/citations?user=3SyYPE8AAAAJ&hl=en){target="_blank"}
@@ -122,8 +122,51 @@ University of Michigan
 ::: {.member-bio}
 Dr. Zhu's group studies the drivers and consequences of biodiversity and ecosystem change.
 :::
-
+[Personal Website](https://seas.umich.edu/research/faculty/kai-zhu){target="_blank"}
 [Group Website](https://zhulab.seas.umich.edu/){target="_blank"}
+:::
+
+::: {.member-card data-lastname="Schnell"}
+
+![](images/members/jschnell.jpg){.member-photo}
+
+### Jordan Schnell
+
+::: {.member-affiliation}
+NOAA
+:::
+
+::: {.member-bio}
+Jordan Schnell is a founder of the Pollen Working Group.
+He is a research scientist at the Cooperative Institute
+for Research in Environmental Sciences (CIRES), working
+at the NOAA Global Systems Laboratory. He led the
+development of NOAA's 3-km pollen forecasting system.
+:::
+
+[Google Scholar](https://scholar.google.com/citations?user=nX-8dscAAAAJ&hl=en){target="_blank"}
+[Personal Website](https://gsl.noaa.gov/about/profiles/jordan-schnell/){target="_blank"}
+
+:::
+
+::: {.member-card data-lastname="Zhang"}
+
+![](images/members/Zhang_Xueying_square.jpg){.member-photo}
+
+### Xueying Zhang
+
+::: {.member-affiliation}
+Baylor College of Medicine
+:::
+
+::: {.member-bio}
+Xueying Zhang is an Assistant Professor and Environmental Epidemiologist at Baylor College of Medicine. Her research focuses on geospatial modeling of various airborne pollutants and aeroallergens, including pollen. She leads a multi-site pollen monitoring network in Houston and investigates the respiratory health effects of ambient pollen exposure in children.
+:::
+
+[Google Scholar](https://scholar.google.com/citations?user=3SyYPE8AAAAJ&hl=en){target="_blank"}
+[LinkedIn](https://www.linkedin.com/in/xueying-zhang-9828054b/){target="_blank"}
+[Personal Website](https://www.bcm.edu/people-search/xueying-zhang-156681){target="_blank"}
+[Group website](https://sites.google.com/view/xueying-zhangs-home/home){target="_blank"}
 
 :::
 

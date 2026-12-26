@@ -1,4 +1,3 @@
-
 ---
 title: "Research and Publications"
 page-layout: full
@@ -11,52 +10,310 @@ execute:
 
 Explore recent pollen-related publications contributed by 
 members of the Pollen Working Group. Publications are 
-retrieved from members' ORCIDs.
+retrieved using members' ORCID identifiers.
+
+## Publication Trends Since 2024
 
 ```{r}
+#| label: prepare-publications
+#| include: false
+
 library(readr)
 library(dplyr)
 library(stringr)
 library(htmltools)
 
+start_year <- 2024L
+
 pub <- read_csv(
   "data/publications.csv",
   show_col_types = FALSE
 ) %>%
+  mutate(Year = suppressWarnings(as.integer(Year))) %>%
+  filter(!is.na(Year), Year >= start_year) %>%
   arrange(desc(Year), desc(Date))
 
-n_pub <- nrow(pub)
+# Standardize DOI and member names for matching.
+normalize_doi <- function(x) {
+  x <- tolower(trimws(coalesce(as.character(x), "")))
+  sub("^(https?://(dx\\.)?doi\\.org/|doi:\\s*)", "", x)
+}
 
-member_names <- unlist(
-  strsplit(
-    na.omit(pub$Member),
-    ";\\s*"
+split_members <- function(x) {
+  if (is.na(x) || !nzchar(trimws(x))) return(character())
+  names <- trimws(strsplit(x, ";", fixed = TRUE)[[1]])
+  unique(names[nzchar(names)])
+}
+
+normalize_name <- function(x) {
+  x <- str_squish(str_replace_all(tolower(x), "[[:punct:]]", " "))
+  x[x %in% c("daniel s w katz", "daniel sw katz", "daniel katz")] <-
+    "daniel katz"
+  x[x %in% c("allison l steiner", "allison steiner")] <-
+    "allison steiner"
+  x[x %in% c("masoud a rostami", "masoud asgharian rostami")] <-
+    "masoud rostami"
+  x
+}
+
+member_signature <- function(x) {
+  paste(sort(unique(normalize_name(split_members(x)))), collapse = ";")
+}
+
+# Optional member-list corrections for specific papers.
+# Lin Meng is a coauthor of this paper, but is missing from its Member
+# field in the supplied publications.csv. This correction affects only
+# this page, not the original CSV. Remove if no longer appropriate.
+member_corrections <- tibble::tribble(
+  ~DOI, ~Add_member,
+  "10.1093/pnasnexus/pgaf405", "Lin Meng"
+)
+
+pub$DOI_key <- normalize_doi(pub$DOI)
+
+for (i in seq_len(nrow(member_corrections))) {
+  matched <- which(pub$DOI_key == normalize_doi(member_corrections$DOI[i]))
+  for (j in matched) {
+    add_name <- member_corrections$Add_member[i]
+    old_names <- split_members(pub$Member[j])
+
+    # Make the correction only when the author is actually listed.
+    if (!is.na(pub$Authors[j]) &&
+        str_detect(pub$Authors[j], fixed(add_name, ignore_case = TRUE)) &&
+        !normalize_name(add_name) %in% normalize_name(old_names)) {
+      pub$Member[j] <- paste(c(old_names, add_name), collapse = "; ")
+    }
+  }
+}
+
+# ================================================================
+# Review multi-member publications by DOI and paper-era affiliation.
+#
+# Individual / within group:
+#   One listed member, OR the listed coauthors share an institution
+#   or the same research group when the work was conducted.
+#
+# Cross-institution:
+#   Listed members collaborate across distinct institutions/groups.
+#
+# Use publication-specific affiliation records, not current profiles.
+# A former student and adviser are not automatically classified as
+# within-group for every future paper.
+#
+# To review a NEW multi-member paper, add its DOI, EXACT member list,
+# classification ("Within" or "Cross"), and brief reason below.
+# If the recorded member list changes, the paper is flagged for review.
+# ================================================================
+
+reviewed_papers <- tibble::tribble(
+  ~DOI, ~Members, ~Category, ~Reason,
+  "10.1021/acsestair.6c00218",
+  "Kai Zhu; Xueying Zhang; Yang Liu",
+  "Cross", "University of Michigan; Baylor College of Medicine; Emory University",
+
+  "10.1016/j.rse.2026.115291",
+  "Allison Steiner; Kai Zhu; Yingxiao Zhang",
+  "Within", "Shared University of Michigan affiliation; Yingxiao Zhang also lists NCAR",
+
+  "10.1093/pnasnexus/pgaf386",
+  "Kai Zhu; Yiluan Song",
+  "Within", "Shared research group / Michigan and UC Santa Cruz affiliations at time of work",
+
+  "10.1029/2025jd044361",
+  "Allison Steiner; Yingxiao Zhang",
+  "Within", "University of Michigan research; NCAR is listed as a present address",
+
+  "10.1029/2024gh001323",
+  "Daniel S.W. Katz; Kai Zhu; Yiluan Song",
+  "Cross", "Cornell University and University of Michigan",
+
+  "10.1016/j.srs.2025.100205",
+  "Daniel S.W. Katz; Kai Zhu; Yiluan Song",
+  "Cross", "Cornell University and Michigan/UC Santa Cruz research group",
+
+  "10.3389/fdata.2025.1507036",
+  "Behnaz Balmaki; Masoud Rostami",
+  "Within", "Both affiliated with University of Texas at Arlington",
+
+  "10.1007/s00442-024-05533-y",
+  "Behnaz Balmaki; Masoud Rostami",
+  "Within", "Both affiliated with University of Texas at Arlington",
+
+  "10.1029/2023jd039891",
+  "Allison Steiner; Yingxiao Zhang",
+  "Within", "Both affiliated with University of Michigan",
+
+  "10.1093/pnasnexus/pgaf405",
+  "Daniel S.W. Katz; Lin Meng",
+  "Cross", "Cornell University and Vanderbilt University"
+)
+
+reviewed_papers$DOI_key <- normalize_doi(reviewed_papers$DOI)
+reviewed_papers$Signature <- vapply(
+  reviewed_papers$Members, member_signature, character(1)
+)
+
+# One member is counted automatically; new multi-member papers
+# without a confirmed rule remain Pending, never guessed.
+classify_paper <- function(doi, members) {
+  listed <- unique(normalize_name(split_members(members)))
+  if (length(listed) == 0L) return("Pending")
+  if (length(listed) == 1L) return("Within")
+
+  hit <- which(
+    reviewed_papers$DOI_key == doi &
+      reviewed_papers$Signature == member_signature(members)
   )
+
+  if (length(hit) == 1L &&
+      reviewed_papers$Category[hit] %in% c("Within", "Cross")) {
+    return(reviewed_papers$Category[hit])
+  }
+  "Pending"
+}
+
+pub$Collaboration <- vapply(
+  seq_len(nrow(pub)),
+  function(i) classify_paper(pub$DOI_key[i], pub$Member[i]),
+  character(1)
 )
 
-n_members <- length(
-  unique(member_names[nzchar(member_names)])
+# Count unique publications by year (the input CSV is already deduplicated).
+# Include years without papers, as well as the current calendar year.
+n_pub <- nrow(pub)
+trend_years <- seq.int(
+  start_year,
+  max(start_year, as.integer(format(Sys.Date(), "%Y")),
+      pub$Year, na.rm = TRUE)
 )
+
+annual <- data.frame(
+  Year = trend_years,
+  Total = vapply(trend_years, function(y) sum(pub$Year == y), integer(1)),
+  Within = vapply(trend_years, function(y) {
+    sum(pub$Year == y & pub$Collaboration == "Within")
+  }, integer(1)),
+  Cross = vapply(trend_years, function(y) {
+    sum(pub$Year == y & pub$Collaboration == "Cross")
+  }, integer(1)),
+  Pending = vapply(trend_years, function(y) {
+    sum(pub$Year == y & pub$Collaboration == "Pending")
+  }, integer(1))
+)
+
+stopifnot(all(annual$Total == annual$Within + annual$Cross + annual$Pending))
+
+# Store unresolved papers in pending for review when running this chunk.
+pending <- pub %>%
+  filter(Collaboration == "Pending") %>%
+  select(Year, Title, DOI, Member)
+
+if (nrow(pending) > 0) {
+  message("Collaboration classification pending for ", nrow(pending), " paper(s).")
+  print(pending, n = Inf, width = Inf)
+}
+```
+
+```{r}
+#| label: total-publications
 
 browsable(
   div(
     class = "publication-stats",
-
+    style = "display: grid; grid-template-columns: 1fr;",
     div(
       class = "publication-stat",
       div(class = "stat-number", n_pub),
-      div(class = "stat-label", "Publications")
-    ),
-
-    div(
-      class = "publication-stat",
-      div(class = "stat-number", n_members),
-      div(class = "stat-label", "Contributing Members")
+      div(class = "stat-label", "Publications since 2024")
     )
   )
 )
 ```
 
+```{r}
+#| label: fig-publication-trends
+#| fig-width: 9
+#| fig-height: 4.8
+#| fig-align: center
+#| out-width: "100%"
+#| fig-alt: "Annual pollen-related publication counts since 2024, showing total, individual or within-group, and cross-institution publications."
+
+# Base R graphics: no additional plotting packages required.
+cols <- c("#204D3D", "#0072B2", "#C46200")
+line_types <- c(1, 2, 3)
+symbols <- c(16, 17, 15)
+
+max_count <- max(1, annual$Total)
+tick_step <- max(1, ceiling(max_count / 6))
+y_top <- ceiling(max_count / tick_step) * tick_step
+y_ticks <- seq(0, y_top, by = tick_step)
+
+old_par <- par(
+  mar = c(4.3, 4.5, 1, 1),
+  mgp = c(2.6, 0.7, 0),
+  family = "sans",
+  las = 1,
+  xaxs = "r", yaxs = "i"
+)
+
+plot(
+  annual$Year, annual$Total,
+  type = "n",
+  xlim = if (nrow(annual) == 1L) annual$Year + c(-0.5, 0.5)
+         else range(annual$Year),
+  ylim = c(0, y_top + max(1, y_top * 0.29)),
+  xlab = "Publication year",
+  ylab = "Number of publications",
+  axes = FALSE
+)
+
+abline(h = y_ticks, col = "#E4EAE6", lwd = 1)
+axis(1, at = annual$Year, labels = annual$Year, col = "#8A9A92")
+axis(2, at = y_ticks, labels = y_ticks, col = "#8A9A92")
+box(bty = "l", col = "#8A9A92")
+
+# Draw the total last so that overlapping totals remain visible.
+series <- c("Total", "Within", "Cross")
+for (i in c(2, 3, 1)) {
+  lines(
+    annual$Year, annual[[series[i]]],
+    type = "b", col = cols[i], lty = line_types[i],
+    pch = symbols[i], lwd = 2.5, cex = 1.05
+  )
+}
+
+legend(
+  "top",
+  legend = c("Total", "Individual / within group", "Cross-institution"),
+  col = cols, lty = line_types, pch = symbols,
+  lwd = 2.5, horiz = TRUE, bty = "n", cex = 0.82
+)
+
+par(old_par)
+```
+
+Counts are annual, not cumulative. Publications with one listed member or
+members from the same institution/research group are counted as
+**individual / within group**. **Cross-institution** publications include
+collaborations between listed members from distinct institutions or research
+groups, based on their affiliations at the time of the work.
+
+```{r}
+#| results: asis
+if (nrow(pending) > 0L) {
+  cat(
+    "\n\n*Classification pending:* ", nrow(pending),
+    " publication(s) are included in the total but not in either collaboration ",
+    "category until their affiliations have been reviewed.\n\n",
+    sep = ""
+  )
+}
+```
+
+These statistics describe coauthorship among listed members, not all
+coauthors of each paper. They do not necessarily indicate collaborations
+initiated through the Pollen Working Group. Counts reflect the available
+publication records; the latest year's count may be incomplete.
 
 ## Recent Publications
 

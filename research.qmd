@@ -12,6 +12,7 @@ Explore pollen-related publications contributed by
 members of the Pollen Working Group. Publications are 
 retrieved using members' ORCID identifiers. 
 Countings start from 2024, the year that the Pollen Work Group began.
+Note: we have not finish adding ORCIDs for all members, please check back.
 
 ```{r}
 #| label: prepare-publications

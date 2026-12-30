@@ -250,7 +250,11 @@ Much of my research involves identifying the relationships between the environme
 Cornell University
 :::
 
-[Group Website](https://www.thekatzlab.com/){target="_blank"}
+::: {.member-bio}
+Dr. Liu’s research focuses on understanding how ecosystems respond to climate change, and how these responses affect ecosystem services and human health. She monitors vegetative and reproductive phenology, explores phenology-climate interactions, and informs public health management using multi-scale remote sensing. 
+:::
+
+[Group Website](https://yuxialiu-rs.github.io/){target="_blank"}
 
 :::
 
@@ -380,7 +384,7 @@ Pollen Sense Inc.
 
 ::: {.member-card data-lastname="Meng"}
 
-![](images/members/Meng_Liu.jpg){.member-photo}
+![](images/members/Meng_Liu.jpg){.member-photo} 
 
 ### Lin Meng
 
